@@ -3,7 +3,7 @@
 Welcome to my personal portfolio website 🚀
 
 🌐 Live Website:
-https://naveedjokhioo.netlify.app/
+https://naveedjokhio.netlify.app/
 
 ## About Me
 
